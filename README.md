@@ -34,17 +34,29 @@ FreeLLMAPI 的 `GET /v1/models` 只返回聊天模型，但它的本地 API 实�
 
 ## 安装
 
+在 Magpie 的「插件 › Discover」里搜索 `FreeLLMAPI` 或 `magpie-freellmapi` 即可安装
+（本仓库带有 `magpie-plugin` 主题标签，Magpie 会自动收录到 Discover 的 GitHub 插件列表；
+首次出现可能需要等 GitHub 搜索缓存刷新几分钟）。
+
+也可以命令行安装：
+
 ```bash
-magpie plugin add "D:\WorkSpace\Project\OLD\mini-g\magpie-freellmapi"
+magpie plugin add https://github.com/SLN178716/magpie-freellmapi
 magpie plugin login freellmapi
+```
+
+安装后建议开启自动更新：
+
+```bash
+magpie plugin autoupdate magpie-freellmapi on
 ```
 
 登录时填入 FreeLLMAPI 的 API Key（默认值见 FreeLLMAPI 桌面端的 API 设置页）。
 
-也可以用 npm / GitHub 安装（发布后）：
+也可以从本地目录安装（适合开发调试）：
 
 ```bash
-magpie plugin add https://github.com/SLN178716/magpie-freellmapi
+magpie plugin add "D:\WorkSpace\Project\OLD\mini-g\magpie-freellmapi"
 ```
 
 登录后重启/刷新 Magpie，FreeLLMAPI 的模型会按类型出现在模型选择器里。
