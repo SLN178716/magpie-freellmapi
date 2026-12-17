@@ -1,0 +1,35 @@
+{
+  "name": "magpie-freellmapi",
+  "version": "0.1.0",
+  "description": "FreeLLMAPI (https://github.com/tashfeenahmed/freellmapi) desktop's chat, image, video, speech, transcription, decision, search, translation and embedding models in Magpie.",
+  "type": "module",
+  "main": "index.mjs",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SLN178716/magpie-freellmapi.git"
+  },
+  "homepage": "https://github.com/SLN178716/magpie-freellmapi",
+  "files": [
+    "index.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "license": "MIT",
+  "keywords": [
+    "magpie",
+    "magpie-plugin",
+    "freellmapi",
+    "image-generation",
+    "text-to-speech",
+    "speech-to-text",
+    "embeddings",
+    "rerank"
+  ],
+  "magpie": {
+    "name": "FreeLLMAPI 全模型",
+    "summary": {
+      "en": "One provider for every model type FreeLLMAPI (https://github.com/tashfeenahmed/freellmapi) serves: chat, images, videos, TTS, STT, decisions, web search, translation/summarization, and embedding/rerank tools.",
+      "zh": "用一个 Magpie 供应商接入 FreeLLMAPI（https://github.com/tashfeenahmed/freellmapi）的对话、生图、视频、TTS、STT、决策、搜索、翻译/摘要，以及 embedding/rerank 工具。"
+    }
+  }
+}
